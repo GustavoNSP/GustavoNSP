@@ -59,6 +59,9 @@ Formado em Análise e Desenvolvimento de Sistemas (Unicid, 2025), atuando como A
   <a href="https://www.linkedin.com/in/gustavonatan" target="_blank" rel="noopener noreferrer">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="Logo LinkedIn" />
   </a>
+  <br>
+  <br>
+  📧 <a href="mailto:natangustavo775@gmail.com">natangustavo775@gmail.com</a> &nbsp;•&nbsp; 📱 <a href="https://wa.me/5511985170710">11 98517-0710</a>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=429398&height=120&section=footer"/>
